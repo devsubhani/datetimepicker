@@ -1,2 +1,4 @@
 $ cat .gitignore
 parse.php
+config.bat
+node_modules
